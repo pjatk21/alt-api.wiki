@@ -8,11 +8,31 @@
 
 1. Wybierz swoje grupy
 
-<img src="https://user-images.githubusercontent.com/30326322/156888708-71e91e26-1b5f-4689-b9c2-b177d5fbc012.png" height="320">
+<img src="https://user-images.githubusercontent.com/30326322/156888708-71e91e26-1b5f-4689-b9c2-b177d5fbc012.png" height="400">
 
 2. Skopiuj link
 
 ### iOS
+
+1. Otwórz aplikację kalendarza
+
+2. Wybierz widok kalendarzy
+
+<img src="https://user-images.githubusercontent.com/30326322/156904165-0d9a5a35-cf70-4ddb-9ad1-3c0a74c4d8d0.jpeg" height="400">
+
+3. Zasubskrybuj nowy kalendarz
+
+<img src="https://user-images.githubusercontent.com/30326322/156904201-f84b0fb0-975d-4ce7-96b0-c4730af0e98e.jpeg" height="300">
+
+4. Wklej link i kliknij "subskrybuj"
+
+<img src="https://user-images.githubusercontent.com/30326322/156904224-7d76b1c5-3695-4004-8653-78bbf00525e9.jpeg" height="300">
+
+5. Nazwij kalendarz itp.
+
+<img src="https://user-images.githubusercontent.com/30326322/156904229-401e76a5-6169-4b53-9253-d767e2215c78.jpeg" height="400">
+
+6. Dodaj i gotowe
 
 ### macOS
 
