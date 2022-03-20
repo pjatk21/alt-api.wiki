@@ -12,7 +12,7 @@
 
 2. Skopiuj link
 
-### iOS
+### iOS (>= 15.0)
 
 1. Otwórz aplikację kalendarza
 
@@ -34,7 +34,7 @@
 
 6. Dodaj i gotowe
 
-### macOS
+### macOS (12.0 >=)
 
 1. Otwórz aplikację kalendarza
 
