@@ -3,6 +3,7 @@
 Ze względu, że nasza aplikacja do planu zajęć jest typową aplikacją SPA (single page app), jest możliwość instalacji jej jako *prawie* natywnej aplikacji.
 
 ## Windows/Linux/macOS/ChromeOS (Chrome)
+> min >=40, recommended >=46
 
 1. Wejdź na https://altapi.kpostek.dev/app
 
@@ -10,7 +11,8 @@ Ze względu, że nasza aplikacja do planu zajęć jest typową aplikacją SPA (s
 
 ![Screenshot 2022-03-26 at 16 17 15](https://user-images.githubusercontent.com/30326322/160247884-5dca000e-45b7-4bd1-a353-9d771fb29556.png)
 
-## iOS (min >=12.2, recommended >=13.0)
+## iOS/iPadOS (Safari)
+> min >=11.3, recommended >=13.0
 
 1. Wejdź na https://altapi.kpostek.dev/app
 
@@ -34,3 +36,7 @@ Ze względu, że nasza aplikacja do planu zajęć jest typową aplikacją SPA (s
 3. Zezwól na instalację
 
 <img src="https://user-images.githubusercontent.com/30326322/160249939-4e1c016f-9589-4073-8717-1c0111e89faf.jpg" width="400" height="auto">
+
+### Inne urządzenia
+
+Lista przeglądarek i systemów wspierających PWA: https://firt.dev/notes/pwa/
