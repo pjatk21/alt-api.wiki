@@ -2,7 +2,7 @@
 
 Ze względu, że nasza aplikacja do planu zajęć jest typową aplikacją SPA (single page app), jest możliwość instalacji jej jako *prawie* natywnej aplikacji.
 
-## Chrome (Windows/Linux/macOS/ChromeOS)
+## Windows/Linux/macOS/ChromeOS (Chrome)
 
 1. Wejdź na https://altapi.kpostek.dev/app
 
@@ -23,4 +23,14 @@ Ze względu, że nasza aplikacja do planu zajęć jest typową aplikacją SPA (s
 
 <img src="https://user-images.githubusercontent.com/30326322/160247981-34edf318-b215-465b-8e15-baffb03a0a7d.jpeg" height="400" width="auto">
 
-## Android
+## Android (Chrome)
+
+1. Wejdź na https://altapi.kpostek.dev/app
+
+2. Na dole powinna się wyświetlić opcja "Dodaj aplikację do ekranu głównego"
+
+<img src="https://user-images.githubusercontent.com/30326322/160249902-69314e72-11d4-429a-8d4f-0f59a117759c.jpg" width="400" width="auto">
+
+3. Zezwól na instalację
+
+<img src="https://user-images.githubusercontent.com/30326322/160249939-4e1c016f-9589-4073-8717-1c0111e89faf.jpg" width="400" width="auto">
