@@ -66,7 +66,7 @@ Dodatkowo, plan zajęć dodany w ten sposób **nie będzie aktualizowany**.
 
 6. Dodaj i gotowe
 
-### macOS (12.0 >=)
+### macOS (>= 12.0)
 
 1. Otwórz aplikację kalendarza
 
