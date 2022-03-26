@@ -37,6 +37,6 @@ Ze względu, że nasza aplikacja do planu zajęć jest typową aplikacją SPA (s
 
 <img src="https://user-images.githubusercontent.com/30326322/160249939-4e1c016f-9589-4073-8717-1c0111e89faf.jpg" width="400" height="auto">
 
-### Inne urządzenia
+## Inne urządzenia
 
 Lista przeglądarek i systemów wspierających PWA: https://firt.dev/notes/pwa/
